@@ -18,7 +18,7 @@ Link to privacy policy of third party service providers used by the app
 
 *   [Google Play Services](https://www.google.com/policies/privacy/)
 *   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
-*   [Yandex Metrica](https://yandex.ru/support/metrica/general/confidential-data.html)
+*   [Yandex Metrica](https://yandex.ru/legal/confidential/)
 
 **Log Data**
 
